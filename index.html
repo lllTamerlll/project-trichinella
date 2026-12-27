@@ -72,12 +72,12 @@
     .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px 16px;
+      gap: 10px 14px;
     }
 
     .nav-links a {
       text-decoration: none;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--muted);
       font-weight: 500;
       transition: color 0.2s ease;
@@ -133,6 +133,13 @@
       margin-bottom: 28px;
     }
 
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
     .btn-primary {
       display: inline-block;
       background: #ffffff;
@@ -149,6 +156,23 @@
     .btn-primary:hover {
       background: #f0fdfa;
       transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.24);
     }
 
     /* Sections */
@@ -331,6 +355,43 @@
       white-space: nowrap;
     }
 
+    /* Full work card */
+    .archive-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-top: 10px;
+    }
+
+    .archive-meta p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    .btn-disk {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      transition: background 0.2s ease;
+    }
+
+    .btn-disk:hover {
+      background: var(--accent-dark);
+    }
+
     /* Footer */
     footer {
       background: var(--navy);
@@ -367,6 +428,7 @@
         <a href="#s11">11 Аналоги</a>
         <a href="#s12">12 Экономика</a>
         <a href="#s13">13 Продвижение</a>
+        <a href="#s14">14 Материалы</a>
       </nav>
     </div>
   </header>
@@ -383,7 +445,10 @@
         Изучение ситуации с трихинеллёзом в городе Ачинске и Красноярском крае на основе данных
         санитарно-эпидемиологической службы и собственных лабораторных исследований.
       </p>
-      <a href="#s04" class="btn-primary">Смотреть проект</a>
+      <div class="hero-actions">
+        <a href="#s04" class="btn-primary">Смотреть проект</a>
+        <a href="#s14" class="btn-secondary">Полная работа (Яндекс Диск)</a>
+      </div>
     </div>
   </section>
 
@@ -680,6 +745,29 @@
         для повышения осведомлённости жителей Красноярского края о рисках заражения трихинеллёзом,
         а также использование результатов в санитарно-просветительской работе среди населения города Ачинска.
       </p>
+    </section>
+
+    <!-- 14: Full work / materials -->
+    <section class="card" id="s14">
+      <div class="section-head">
+        <span class="sec-num">14</span>
+        <h2>Полная работа и материалы проекта</h2>
+      </div>
+      <div class="archive-banner">
+        <div class="archive-meta">
+          <strong>Архив полной работы на Яндекс Диске</strong>
+          <p>
+            Здесь собраны исходные документы, таблицы и дополнительные материалы исследования
+            для детального ознакомления жюри и участников ярмарки.
+          </p>
+        </div>
+        <a
+          href="https://disk.yandex.ru/d/hs5-96f72YFJ1Q"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-disk"
+        >Открыть на Яндекс Диске</a>
+      </div>
     </section>
 
   </main>
